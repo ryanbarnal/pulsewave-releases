@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulsewave Manual</title><link rel="icon" href="logo.svg">
+<style>
+:root{--bg:#000;--panel:#0d0d0d;--panel2:#161616;--text:#f5f5f5;--muted:#8a8a8a;--a:#fff;--a1:#fff}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{text-align:center;padding:40px 16px 20px}header img{width:84px;border-radius:24%}
+h1{margin:10px 0 0}main{max-width:820px;margin:auto;padding:0 16px 40px}
+nav{background:var(--panel);border-radius:14px;padding:14px 20px;margin-bottom:24px}nav a{color:var(--a);display:inline-block;margin:3px 12px 3px 0}
+section{background:var(--panel);border-radius:14px;padding:6px 22px 16px;margin-bottom:18px}
+h2{color:var(--text);font-weight:400}a{color:var(--a)}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:7px;border-bottom:1px solid #ffffff14}
+kbd{background:#1c1c36;border:1px solid #ffffff33;border-radius:5px;padding:1px 6px;font-size:13px}
+.muted{color:var(--muted)}footer{text-align:center;color:var(--muted);padding:20px 16px 40px}footer strong{color:var(--text)}
+details{margin:10px 0}summary{cursor:pointer;font-weight:600}
+body{font-weight:300}b,strong,h1,h3{font-weight:500}h1{font-weight:300;letter-spacing:.02em}section,nav,.card{border:1px solid #ffffff14}.btn{border:1px solid #fff!important;color:#fff!important;font-weight:400!important}.step{background:transparent!important;border:1px solid #fff;font-weight:400}.note{border-left:1px solid #fff!important}a{color:#fff}</style></head><body>
+<header><img src="logo.svg" alt=""><h1>Pulsewave User Manual</h1><p class="muted">Version 1.14 · Created by <strong>Ryan Ocbina Barnal</strong></p></header>
+<main>
+<nav><a href="#start">Getting started</a><a href="#look">Phone layout &amp; themes</a><a href="#install">Installing</a><a href="#play">Playing music</a><a href="#library">Library &amp; playlists</a><a href="#family">Family server</a><a href="#sync">Sync devices</a><a href="#viz">Visual effects</a><a href="#eq">Equalizer</a><a href="#lyrics">Lyrics</a><a href="#keys">Shortcuts</a><a href="#faq">FAQ &amp; troubleshooting</a></nav>
+
+<section id="start"><h2>1. Getting started</h2>
+<ol><li>Open Pulsewave. The animated intro plays.</li>
+<li>Press <b>Tap to start</b>, or press <kbd>Enter</kbd>.</li>
+<li>Press <b>Add music</b> and choose one or more songs, or drag audio files onto the window.</li>
+<li>To add a whole music folder at once, press <b>Folder</b> next to <b>＋ Add</b> in the Library. Every song inside it, including in the folders inside it, is added. (Computers only; phones can't pick folders.)</li>
+<li>Playback starts on its own. Use the controls under the visuals.</li></ol>
+<p>Supported formats: MP3, M4A/AAC, WAV, OGG, OPUS and FLAC. FLAC depends on your browser or device. Your music stays on your device. Nothing is uploaded.</p>
+<p class="muted">Tip: name files <code>Artist - Title.mp3</code> and Pulsewave shows the artist and title separately.</p></section>
+
+<section id="look"><h2>1b. Phone layout, themes and settings</h2>
+<h3>On a phone</h3>
+<p>Pulsewave shows one screen at a time. Use the tab bar at the bottom:</p>
+<ul><li><b>Playing:</b> lyrics or visual effects, with the play controls.</li>
+<li><b>Library:</b> playlists, songs, artists, albums and Up Next.</li>
+<li><b>Lyrics:</b> lyric settings, fonts, karaoke and Tap to time.</li>
+<li><b>EQ:</b> the equalizer.</li></ul>
+<p>While you browse, a <b>mini player</b> above the tab bar shows the current song with play/pause and next. Tap it to go back to Playing.</p>
+<h3>Settings (gear icon, top right)</h3>
+<ul><li><b>Appearance:</b> <em>Auto</em> follows your device's light or dark setting. You can also choose <em>Dark</em> or <em>Light</em>. The lyrics and visuals screen always stays dark so it's easy to read.</li>
+<li><b>Accent colour:</b> Black &amp; white (the default), Sunset, Ocean, Forest, Grape or Rose. It colours the buttons, progress bar, highlights and visual effects.</li>
+<li><b>Visual effects:</b> <em>Auto</em> picks <em>Lite</em> on phones and slower computers, which is smoother and easier on the battery. <em>Full</em> uses every effect at full resolution. <em>Off</em> hides the effects; lyrics and album art still show.</li>
+<li><b>Streaming quality (family server):</b> <em>Auto</em> converts lossless (FLAC, WAV) and very large files to 192 kbps MP3 while streaming, so they play smoothly even when your home internet is slow. <em>High</em> (256 kbps), <em>Normal</em> (160 kbps) and <em>Saver</em> (96 kbps) use less mobile data. <em>Original</em> always sends the file as it is. The NAS keeps the converted copies so songs start faster next time. Your music files are never changed.</li>
+<li><b>Intro animation:</b> choose which intro plays when Pulsewave opens.</li></ul>
+<p>Your choices are remembered on each device.</p></section>
+
+<section id="install"><h2>2. Installing</h2>
+<h3>Windows</h3><ol><li>Download <b>Pulsewave-Setup.exe</b> from the <a href="https://pulsewave.ryanbarnal.com/download.html">download page</a>.</li><li>Run it. If Windows SmartScreen appears, click <b>More info → Run anyway</b>. The app is not code-signed yet.</li><li>Choose a folder and finish. Pulsewave appears in the Start menu and on the desktop.</li></ol>
+<h3>macOS</h3><ol><li>Download <b>Pulsewave.dmg</b>. Pick the Apple Silicon (arm64) version for M1/M2/M3/M4 Macs, or the Intel (x64) version.</li><li>Open it and drag <b>Pulsewave</b> into <b>Applications</b>.</li><li>The first time, <b>right-click the app → Open → Open</b>. macOS asks once because the app is not notarized yet.</li></ol>
+<h3>Free trial and activation (desktop app)</h3>
+<p>The Windows and Mac app is free for <b>30 days</b>. <b>Settings → Activation</b> shows how many days are left. After that it asks for an <b>activation key</b>: paste it in <b>Settings → Activation</b>, or on the screen that appears when the trial ends. One key works on all your computers. To get a key, press <b>Buy a key</b> (₱299, paid once by GCash, Maya or bank transfer): pay, then fill in the short form with your receipt's reference number. Ryan checks the payment and emails your key, usually within a day. Or email <a href="mailto:contact@ryanbarnal.com">contact@ryanbarnal.com</a>. Your library and playlists are kept the whole time. The web app and phone app are always free. Activating once covers <b>every user account</b> on that computer: the others don't need to enter the key.</p>
+<h3>Make Pulsewave your default music player</h3>
+<p>Then double-clicking a song on your computer opens Pulsewave and plays it straight away. A <code>.lrc</code> lyrics file with the same name, sitting next to the song, is picked up too. Songs opened this way are <b>not</b> copied into your library. Use <b>⋯ → Add to library</b> if you want to keep one. Select several songs and press Enter to play them all.</p>
+<p>Installing Pulsewave never changes which app opens your songs. It only adds Pulsewave to <b>Open with</b> and to Windows' <b>Default apps</b>, so you choose.</p>
+<p><b>Windows 10 / 11:</b> right-click any MP3 → <b>Open with → Choose another app</b> → <b>Pulsewave</b> → tick <b>Always use this app</b> → <b>OK</b>. Repeat once for each type you use (M4A, FLAC, WAV…). Or go to <b>Settings → Apps → Default apps → Pulsewave</b> and set each type there.</p>
+<p><b>Mac:</b> select any MP3 in Finder → <b>File → Get Info</b> (⌘I) → <b>Open with: Pulsewave</b> → <b>Change All…</b>. Repeat for other types (M4A, FLAC…).</p>
+<p><b>Installed web app (Chrome or Edge on a computer):</b> after installing Pulsewave from the browser, it also appears under <b>Open with</b>.</p>
+<h3>Updates</h3>
+<p>When a new version is out, a thin bar appears at the top of the window: <b>Pulsewave X is available (you have Y)</b>, with <b>What's new</b>, <b>Skip this version</b>, <b>Later</b> and <b>Install update</b>. <b>Windows:</b> Install update downloads it, with progress shown in the bar, then installs and reopens Pulsewave by itself. <b>Mac:</b> Download saves the new disk image and opens it. Drag Pulsewave into Applications and choose Replace. On both, <b>Help → Check for Updates…</b> checks right away. Your library, playlists and settings are always kept. Versions before 1.7.1 don't update themselves, so install 1.7.1 once by hand.</p>
+<h3>iPhone / iPad</h3><ol><li>Open <b>pulsewave.ryanbarnal.com</b> in Safari.</li><li>Tap the <b>Share</b> button and then <b>Add to Home Screen</b>.</li></ol>
+<h3>Android</h3><ol><li>Open <b>pulsewave.ryanbarnal.com</b> in Chrome.</li><li>Tap <b>⋮</b> and then <b>Install app</b> (or <b>Add to Home screen</b>).</li></ol></section>
+
+<section id="play"><h2>3. Playing music</h2>
+<table><tr><td>▶ / ⏸</td><td>Play or pause</td></tr><tr><td>⏮ ⏭</td><td>Previous / next track. Previous restarts the song if it has played for more than 3 seconds.</td></tr>
+<tr><td>Shuffle</td><td>Plays every song in the list once, in random order, before any song repeats. Previous goes back to the song you just heard.</td></tr><tr><td>🔁 / 🔂</td><td>Repeat: off → repeat all → repeat one</td></tr>
+<tr><td>Seek bar</td><td>Drag to jump within the song</td></tr><tr><td>🔊 + slider</td><td>Volume. Click the speaker to mute.</td></tr></table>
+<p>Tap any song in the Library to play it. The rest of that list plays after it. You can also control playback from your keyboard's media keys, your phone's lock screen or Bluetooth headphones.</p></section>
+
+<section id="library"><h2>3b. Library &amp; playlists</h2>
+<p>Every song you add is saved in your <b>Library</b> on this device, so it is still there next time. Nothing is uploaded. The Library tab has five sections:</p>
+<ul><li><b>Playlists:</b> your playlists, plus two automatic ones. <em>Favorite Songs</em> holds every song you tap ♡ on. <em>Recently Added</em> holds your newest songs.</li>
+<li><b>Songs:</b> everything in your library. Sort by title, artist or recently added.</li>
+<li><b>Artists</b> and <b>Albums:</b> grouped automatically. Pulsewave reads the title, artist, album and cover art stored in MP3 files.</li>
+<li><b>Up Next:</b> the play queue. Shows what is playing now and what comes after.</li></ul>
+<h3>Make a playlist</h3>
+<ol><li>Open <b>Library → Playlists</b> and tap <b>＋ New Playlist</b>.</li><li>Give it a name and tap <b>Create</b>.</li><li>Tap <b>＋ Add songs</b>, tick the songs you want with <b>＋</b>, then tap <b>Done</b>.</li></ol>
+<p>You can also tap <b>⋯</b> on any song → <b>Add to playlist…</b>, and pick a playlist or make a new one right there.</p>
+<h3>Edit a playlist</h3>
+<ul><li><b>Reorder:</b> on a computer, drag a song by its <b>⋮⋮</b> handle. On a phone, use <b>⋯ → Move up / Move down</b>.</li>
+<li><b>Remove a song:</b> <b>⋯ → Remove from this playlist</b>. The song stays in your library.</li>
+<li><b>Rename or delete:</b> tap <b>⋯</b> next to <b>＋ Add songs</b>.</li>
+<li>The playlist cover is made from the album art of its songs.</li></ul>
+<h3>Playlist folders</h3>
+<p>Folders keep your playlists organized, for example <em>Workout</em>, <em>Chill</em> or <em>Party</em>.</p>
+<ul><li><b>Make a folder:</b> <b>Library → Playlists → 📁 New Folder</b>.</li>
+<li><b>Put a playlist in a folder:</b> open the playlist → <b>⋯ → Move to folder…</b>. Choose <b>No folder</b> to take it out again.</li>
+<li><b>New playlist inside a folder:</b> open the folder and tap <b>＋ New Playlist</b>.</li>
+<li><b>Play a whole folder:</b> open it and tap <b>▶ Play</b> or <b>🔀 Shuffle</b>. All songs from all its playlists play.</li>
+<li><b>Rename or delete a folder:</b> open it and tap <b>⋯</b>. Deleting a folder keeps its playlists. They move back to Playlists.</li></ul>
+<h3>Import a folder of music</h3>
+<p>Tap <b>📂 Import Folder</b> and choose a folder on your computer. Every song in it is added to your library and saved as a playlist named after the folder. Subfolders each become their own playlist. If you are inside a playlist folder when you import, the new playlists go into that folder. Phones may not allow picking whole folders. Use <b>＋ Add</b> there instead.</p>
+<h3>Song menu (⋯)</h3>
+<p><b>Play next</b>, <b>Add to queue</b>, <b>Add to playlist</b>, <b>Favorite</b>, <b>Go to artist</b>, <b>Go to album</b> and <b>Delete from library</b>.</p>
+<h3>Start over</h3>
+<p><b>Settings → This device's library → Clear this device's library</b> removes every song, playlist, folder and favourite saved on that device, after asking you to confirm. Music files elsewhere on your computer, and the family server, are not touched. On the family server, the admin can delete songs that people added from the app under <b>🏠 → Uploaded songs</b>, one person's or everyone's.</p>
+<h3>Search</h3><p>Type in the search box at the top of the Library. It searches song titles, artists, albums and playlist names.</p>
+<p class="muted">Note: the web app, the Windows app and the Mac app each keep their own library. Browsers can remove saved data if your device runs very low on space.</p></section>
+
+<section id="family"><h2>3b+. Family server 🏠</h2>
+<p>Run <b>Pulsewave Server</b> on your NAS, such as a QNAP, so the whole family streams the same music collection. Everyone gets their own account, favorites and playlists, and anyone can share playlists with the family. Follow the <a href="family-server.html"><b>Family Server setup guide</b></a>.</p>
+<ul><li>Tap <b>🏠</b> to sign in, switch between the <b>family library</b> and this device's own library, or change your password.</li>
+<li><b>Share a playlist:</b> open it → <b>⋯ → Share with family</b>. Others see it with a 👪 badge and can play it or <b>Copy to my playlists</b>.</li>
+<li><b>Listen link:</b> <b>⋯ → Make a listen link</b> copies a link that anyone can open on pulsewave.ryanbarnal.com to play that playlist without an account. <b>⋯ → Turn off listen link</b> stops it.</li>
+<li><b>Joining:</b> the admin copies an <b>invite link</b> from 🏠 and sends it with your name and password. Open it and sign in. A server's name is only shown to its signed-in members.</li>
+<li><b>More than one family?</b> 🏠 → <b>Add another family server</b>. You only ever see the servers you've signed in to; switch between them at the top of 🏠. <b>Sign out</b> removes a server from the device.</li>
+<li><b>Your own family server:</b> any family can run one at home. See the <a href="family-server.html">setup guide</a>.</li>
+<li><b>Add music:</b> <b>＋ Add</b> uploads songs to the NAS if the admin allowed you to add music. <b>Folder</b> adds a whole folder, including the folders inside it (on computers).</li>
+<li>The admin manages family members under 🏠: add people, reset passwords, choose who can add music, rescan the music folder.</li></ul></section>
+
+<section id="sync"><h2>3c. Sync between phone and computer ⇄</h2>
+<p>Keep the same <b>songs, album art, lyrics, playlists, folders and favorites</b> on all your devices. Devices connect directly to each other. Your music isn't uploaded to any cloud and there's no account to make.</p>
+<h3>Pair two devices (once)</h3>
+<ol><li>On your computer (desktop app or website), tap <b>⇄</b> at the top. A QR code and a 6-letter code appear.</li>
+<li>On your phone, <b>point the camera at the QR code</b> and open the link. Pulsewave opens and connects by itself.<br>Or open Pulsewave on the phone, tap <b>⇄</b>, type the code and tap <b>Connect</b>.</li>
+<li>Keep both open while they sync. A bar shows <em>Receiving … / Sending …</em>, then <b>✓ Up to date</b>.</li></ol>
+<h3>After pairing</h3>
+<ul><li>With <b>Sync automatically</b> on, paired devices find each other and sync whenever both have Pulsewave open. A green dot on ⇄ means they're connected.</li>
+<li>While connected, changes appear on the other device within seconds: new songs, playlist edits, favorites and deletions.</li>
+<li>Tap <b>Sync now</b> next to a paired device to connect right away. Tap <b>✕</b> to forget it.</li></ul>
+<h3>How changes are combined</h3>
+<ul><li>Songs on either device are copied to the other.</li>
+<li>If the same playlist was changed on both devices, the most recent change wins.</li>
+<li>Deleting a song or playlist on one device deletes it on the other at the next sync.</li></ul>
+<h3>Good to know</h3>
+<ul><li>The first sync copies whole music files, so it can take a while for a big library. Use Wi-Fi.</li>
+<li>Both devices need internet. A free public service (PeerJS) introduces the devices to each other, and the music then goes directly from one to the other. On some strict office or school networks the direct link may be blocked.</li>
+<li>Phones pause apps in the background. Keep Pulsewave on screen during a big sync.</li>
+<li>Each device stores its own copy of the music, so make sure your phone has enough free space.</li></ul></section>
+
+<section id="viz"><h2>4. Visual effects</h2>
+<p>Pick an effect with the buttons at the top left of the visuals:</p>
+<ul><li><b>Bars:</b> classic spectrum analyzer bars</li><li><b>Wave:</b> glowing oscilloscope waveform</li><li><b>Radial:</b> circular spectrum that spins and pulses</li><li><b>Galaxy:</b> starfield that speeds up with the energy of the music</li><li><b>Tunnel:</b> rotating hexagon tunnel that reacts to the beat</li></ul>
+<p>The colored dots at the top right switch the color theme: Neon, Sunset, Forest, Ocean or Candy. Every effect flashes on the beat. Double-click the visuals, or press <kbd>F</kbd>, for full screen. Pulsewave remembers your choices.</p></section>
+
+<section id="eq"><h2>5. Equalizer</h2>
+<p>Open the <b>Equalizer</b> tab. It has 10 bands: 32 Hz, 64, 125, 250, 500, 1k, 2k, 4k, 8k and 16 kHz. Each band goes from −12 to +12 dB.</p>
+<ul><li><b>Presets:</b> Flat, Bass Boost, Treble Boost, Rock, Pop, Jazz, Classical, Electronic, Hip-Hop, Vocal, Acoustic and Late Night</li><li><b>Custom:</b> drag any slider and the preset changes to Custom</li><li><b>EQ on:</b> switches the equalizer on or off, so you can compare</li><li><b>Bass boost:</b> adds up to +12 dB of deep bass</li><li><b>Balance:</b> shifts the sound left or right</li><li><b>Reset:</b> sets everything back to Flat</li></ul>
+<p class="muted">Boosting can make loud songs distort, so Pulsewave automatically lowers the overall volume by the amount you boost, and a built-in limiter catches any peaks. The EQ tab shows how much. If music sounds quieter with a preset, that is why. Turn your device volume up a little.</p></section>
+
+<section id="lyrics"><h2>6. Lyrics</h2>
+<p>Press <b>🎤 Lyrics</b> (or <kbd>L</kbd>) to switch the big screen between <b>lyrics</b> and <b>visual effects</b>.</p>
+<p>The lyrics screen is calm and easy to read. It shows a soft, blurred background made from the song's album art, large lyrics, and the song's cover in the corner. The visual effects keep playing as a soft strip behind the play controls, so the words stay clear.</p>
+<h3>Album art and trivia</h3>
+<p>When a song starts, and during instrumental breaks with nothing to sing, the lyrics step aside and the <b>album cover</b> appears with a <b>"Did you know?"</b> fact. While singing, a small fact bubble pops up now and then at the bottom.</p>
+<p>Facts come from the song file (year, genre), your own listening (how many times you've played it, how many songs by that artist you have), Apple's iTunes catalog (release date, album, track number, genre, and cover art for songs that have none) and Wikipedia (about the artist). Turn off <b>Show album art &amp; trivia</b> in the Lyrics tab to stop online look-ups. That setting sends the song title and artist to Apple and Wikipedia.</p>
+<p>Pulsewave looks for lyrics in this order:</p>
+<ol><li><b>Lyrics you saved</b> for that song in the Lyrics tab.</li>
+<li><b>A .lrc file</b> with the same name as the song, for example <code>Artist - Title.mp3</code> + <code>Artist - Title.lrc</code>. Add both files together. You can also add the .lrc file later, or press <b>Load .lrc</b>.</li>
+<li><b>Lyrics stored inside the song file.</b> Many MP3s carry them.</li>
+<li><b>Online search</b> in the free LRCLIB lyrics database. This sends the song's title, artist and length to lrclib.net. Turn it off with <b>Find lyrics online automatically</b>.</li></ol>
+<h3>Karaoke mode 🎙</h3>
+<p>Press <b>🎙 Karaoke</b> above the visuals, press <kbd>K</kbd>, or switch on <b>Karaoke mode</b> in the Lyrics tab. Pulsewave turns down the singer's voice and keeps the music and bass. Any song becomes a karaoke track. The lyrics light up word by word as they are sung, and the current line pulses with the beat.</p>
+<p class="muted">How it works: most studio songs put the lead voice in the center of the stereo mix. Karaoke mode cancels what is in the center. It works best on stereo studio recordings. Live recordings, mono songs, or songs with lots of echo on the voice may keep some of the vocals. Drums and instruments that are also in the center get quieter too.</p>
+<h3>Letter-by-letter, following the singer</h3>
+<p>The current line fills in <b>letter by letter</b> as it is sung. With <b>Follow the singer's voice</b> switched on (Lyrics tab), Pulsewave listens for the vocal part of the music. The letters move while the singer sings and wait while they pause or hold a note. This works best on stereo studio songs where the voice is in the center. It's a smart estimate, not exact.</p>
+<h3>Tap to time ⏱ (exact timing)</h3>
+<p>To make the lyrics match the singer exactly, time them yourself once:</p>
+<ol><li>Play the song and open the <b>Lyrics</b> tab. The song needs lyrics first.</li>
+<li>Press <b>Start timing this song</b>. The song starts a few seconds before the first line.</li>
+<li>Each time the <b>highlighted word</b> is sung, tap <b>TAP</b>, or press <kbd>Space</kbd> or <kbd>Enter</kbd>.</li>
+<li>Made a mistake? Press <b>↶ Undo</b> (or <kbd>Backspace</kbd>). It jumps back a little so you can tap again. <b>⏪ 5s</b> rewinds 5 seconds.</li>
+<li>Press <b>✓ Save</b>. You can save part-way and finish later.</li></ol>
+<p>Your timing is saved with the song and syncs to your other devices. It's stored as an "enhanced .lrc", the standard karaoke format.</p>
+<h3>Fonts</h3>
+<p>In the Lyrics tab, choose a <b>Font</b>: System, Poppins, Montserrat, Bebas Neue, Oswald, Playfair Display, Lora, Pacifico, Caveat, Permanent Marker, Bungee, Comfortaa or Press Start 2P (retro). Fonts other than System download from Google Fonts the first time. You can also turn on <b>ALL CAPS</b> and change the <b>Text size</b>.</p>
+<h3>Word-by-word timing from a file</h3>
+<p>With a normal synced .lrc file, Pulsewave sweeps the color across each line in time with it. For exact word timing, use an "enhanced" .lrc file with a time before each word, for example:<br><code>[00:12.00] &lt;00:12.00&gt;Feel &lt;00:12.40&gt;the &lt;00:12.70&gt;beat</code></p>
+<h3>Synced or not synced</h3>
+<p><b>Synced</b> lyrics (.lrc, with times like <code>[01:23.45]</code>) move exactly with the singer. <b>Plain</b> lyrics have no times, so Pulsewave scrolls them evenly through the song.</p>
+<h3>Lyrics tab</h3>
+<ul><li><b>Paste your own:</b> type or paste lyrics into the box and press <b>Save lyrics</b>. Plain text or LRC both work.</li>
+<li><b>Search online:</b> looks the song up again.</li>
+<li><b>Forget saved:</b> removes your saved copy.</li>
+<li><b>Timing −0.5 s / +0.5 s:</b> nudges the lyrics if they are early or late. Pulsewave remembers this for each song.</li>
+<li><b>Text size:</b> makes the lyrics bigger or smaller.</li></ul>
+<p class="muted">Tip: in full-screen mode (<kbd>F</kbd>) the lyrics get bigger, which is good for karaoke on a TV.</p></section>
+
+<section id="keys"><h2>7. Keyboard shortcuts</h2>
+<table><tr><td><kbd>Space</kbd></td><td>Play / pause</td></tr><tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Previous / next track</td></tr><tr><td><kbd>Shift</kbd> + <kbd>←</kbd> / <kbd>→</kbd></td><td>Skip back / forward 10 seconds</td></tr><tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Volume</td></tr><tr><td><kbd>M</kbd></td><td>Mute</td></tr><tr><td><kbd>S</kbd></td><td>Shuffle</td></tr><tr><td><kbd>R</kbd></td><td>Repeat mode</td></tr><tr><td><kbd>V</kbd></td><td>Next visual effect</td></tr><tr><td><kbd>F</kbd></td><td>Full-screen visuals</td></tr><tr><td><kbd>L</kbd></td><td>Show / hide lyrics</td></tr><tr><td><kbd>K</kbd></td><td>Karaoke mode</td></tr><tr><td><kbd>H</kbd></td><td>Help</td></tr></table></section>
+
+<section id="faq"><h2>8. FAQ &amp; troubleshooting</h2>
+<details><summary>Rough, crackly or stuttering sound</summary><p><b>Crackly or distorted on loud songs:</b> set the Equalizer to <b>Flat</b> and Bass boost to 0 to compare. Pulsewave already lowers the volume to make room for boosts. <b>Pauses or stutters while streaming from the family server:</b> the connection is too slow to keep up. Pulsewave shows "Loading… the connection is slow" when that happens. Use Wi-Fi, or check the NAS's internet upload speed. <b>On an older phone:</b> set <b>Settings → Visual effects</b> to <b>Lite</b> or <b>Off</b>.</p></details>
+<details><summary>No sound</summary><p>Check the volume slider and the mute button, and your device's volume. On iPhone, also check the silent switch. Make sure you pressed <b>Tap to start</b>, because browsers only allow sound after a tap.</p></details>
+<details><summary>A song won't play</summary><p>Your device may not support that format. Convert it to MP3 or M4A.</p></details>
+<details><summary>Sync won't connect</summary><p>Make sure Pulsewave is open on both devices and both are online. Check that you typed the code correctly. Close and reopen ⇄ to try again. Some workplace or school networks block direct device connections. Try mobile data or a home network.</p></details>
+<details><summary>My songs disappeared</summary><p>Songs are saved in the browser or app you added them in. Use <a href="#sync">Sync</a> to copy them between your phone, the website and the desktop app. Private or incognito windows forget everything when closed. Clearing your browser's site data also removes them.</p></details>
+<details><summary>No lyrics appear</summary><p>Check the Lyrics tab. If it says nothing was found, the song may not be in LRCLIB, or its name may not match. Rename the file to <code>Artist - Title</code> and press <b>Search online</b>, or paste the lyrics yourself.</p></details>
+<details><summary>The visuals are slow on my phone</summary><p>Try the <b>Bars</b> or <b>Wave</b> effect. They use the least power.</p></details>
+<details><summary>Windows or macOS warns about the app</summary><p>The installers are not code-signed yet. Follow the steps in <a href="#install">Installing</a>.</p></details>
+</section>
+</main>
+<footer>Pulsewave © 2026 · Created by <strong>Ryan Ocbina Barnal</strong> · <a href="./">Open the player</a></footer>
+</body></html>
