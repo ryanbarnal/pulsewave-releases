@@ -12,6 +12,8 @@ This repository holds the installers and the [web app](https://pulsewave.ryanbar
 | Computer | Installer | Size |
 | --- | --- | --- |
 | Windows 10 and 11 (64-bit) | [Pulsewave-Setup.exe](https://github.com/ryanbarnal/pulsewave-releases/releases/download/v1.14.4/Pulsewave-Setup.exe) | 116 MB |
+| Mac with Apple silicon (M1 and later) | [Pulsewave-arm64.dmg](https://github.com/ryanbarnal/pulsewave-releases/releases/download/v1.14.4/Pulsewave-arm64.dmg) | 116 MB |
+| Mac with Intel | [Pulsewave-x64.dmg](https://github.com/ryanbarnal/pulsewave-releases/releases/download/v1.14.4/Pulsewave-x64.dmg) | 120 MB |
 
 On phones and tablets, open the [web app](https://pulsewave.ryanbarnal.com) and add it to the home screen.
 The installers aren't code-signed yet: on Windows choose **More info → Run anyway**; on a Mac, right-click the
